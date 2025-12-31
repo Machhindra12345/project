@@ -1,0 +1,89 @@
+ECLIPS PROCESS
+
+
+
+* **Write a function in maven**
+
+**package basis1;**
+
+
+
+**public class Abc {**
+
+
+
+\*\*public static void main(String\\\[] args)\*\*
+
+\\\*\\\*{\\\*\\\*
+
+		\\\*\\\*System.out.println("\\\\\\\*");\\\*\\\*
+
+		\\\*\\\*System.out.println("\\\\\\\*\\\\\\\*");\\\*\\\*
+
+		\\\*\\\*System.out.println("\\\\\\\*\\\\\\\*\\\\\\\*\\\\\\\*");\\\*\\\*
+
+		\\\*\\\*System.out.println("\\\\\\\*\\\\\\\*\\\\\\\*\\\\\\\*\\\\\\\*");\\\*\\\*
+
+		\\\*\\\*System.out.println("\\\\\\\*\\\\\\\*\\\\\\\*\\\\\\\*");\\\*\\\*
+
+		\\\*\\\*System.out.println("\\\\\\\*\\\\\\\*\\\\\\\*");\\\*\\\*
+
+		\\\*\\\*System.out.println("\\\\\\\*");\\\*\\\*
+
+	\\\*\\\*}\\\*\\\* 
+
+
+
+
+
+***basic short key to syso ctrlspace enter = "System.out.println("\*"); will be there.***
+
+
+
+----------------------------DATA TYPES-----------------------------
+
+
+DATA:- Multiple Identities i.e., collection of information.
+
+
+						DATA TYPES
+ 						     |	
+---------------------------------------------------- |  ----------------------------------------------------
+|						     |							   |
+1. Primitive					     | 						1. Non- Primitive
+
+1. Numeric   			 1. Non numeric 							1. string
+						1.character 						2. arrays		(This is all are collection)
+													3. list	
+						2.boolen						4. arrays list						
+1.1. Intergers 1.1.  2 Decimal										5. map	
+	byte		float										6. HashMap
+	short		double
+	int
+	long 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
